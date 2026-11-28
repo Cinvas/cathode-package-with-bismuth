@@ -1,0 +1,20 @@
+{
+  "propellant": "Bi/Bi2-neutral",
+  "discharge_A": null,
+  "mass_flow_mg_s": null,
+  "insert_diameter_mm": null,
+  "insert_length_mm": null,
+  "orifice_diameter_mm": null,
+  "orifice_length_mm": null,
+  "insert_wall_temperature_K": null,
+  "orifice_wall_temperature_K": null,
+  "work_function_eV": null,
+  "richardson_A_m2_K2": null,
+  "bi2_neutral_fraction": null,
+  "viscosity_Pa_s": null,
+  "gamma": null,
+  "ion_recycling_fraction": null,
+  "molecular_ion_intact_fraction": null,
+  "metastable_quench": null,
+  "neutral_tmac": null
+}

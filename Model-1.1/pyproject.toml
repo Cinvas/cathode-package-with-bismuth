@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bismuth-cathode-v7"
+version = "7.0.0"
+description = "Steady two-region 0D Bi/Bi2 hollow cathode research model"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2"]
+
+[project.scripts]
+bismuth-cathode = "bismuth_cathode.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bismuth_cathode*"]
