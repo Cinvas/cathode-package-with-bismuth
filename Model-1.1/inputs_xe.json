@@ -1,14 +1,14 @@
 {
   "propellant": "Xe",
-  "discharge_A": null,
-  "mass_flow_mg_s": null,
-  "insert_diameter_mm": null,
-  "insert_length_mm": null,
-  "orifice_diameter_mm": null,
-  "orifice_length_mm": null,
-  "insert_wall_temperature_K": null,
+  "discharge_A": 1,
+  "mass_flow_mg_s": 0.039,
+  "insert_diameter_mm": 1,
+  "insert_length_mm": 10,
+  "orifice_diameter_mm": 0.3,
+  "orifice_length_mm": 0.8,
+  "insert_wall_temperature_K": 1310,
   "orifice_wall_temperature_K": null,
-  "work_function_eV": null,
-  "richardson_A_m2_K2": null,
+  "work_function_eV": 1.67,
+  "richardson_A_m2_K2": 1.2e4,
   "double_sheath_variant": "journal_2020"
 }
