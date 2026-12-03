@@ -8,7 +8,7 @@
   "orifice_length_mm": 0.8,
   "insert_wall_temperature_K": 1310,
   "orifice_wall_temperature_K": null,
-  "work_function_eV": 1.67,
-  "richardson_A_m2_K2": 1.2e4,
+  "work_function_eV": null,
+  "richardson_A_m2_K2": 1.2e6,
   "double_sheath_variant": "journal_2020"
 }
