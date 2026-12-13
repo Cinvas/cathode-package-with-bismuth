@@ -1,0 +1,9 @@
+{
+  "model": "X3",
+  "iteration": 1,
+  "unit": "W",
+  "heat_mode": "gross_kinetic_not_validated_net_heat",
+  "emitter_bombardment_P": 0.44696239602627674,
+  "orifice_plate_bombardment_P": 0.054875954091611875,
+  "orifice_lateral_bombardment_P": 1.943490325491188
+}

@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: cathode
+Version: 1.1.1
+Summary: Hollow cathode modeling package
+Author: Chris Wordingham <cjw4@alumni.princeton.edu>, Pierre-Yves Taunay <ptaunay@princeton.edu>
+License: LGPLv3
+License-File: LICENSE
+License-File: AUTHORS
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: h5py
+Requires-Dist: pandas
+Requires-Dist: tables
+Dynamic: author
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: summary
