@@ -11,7 +11,7 @@ orifice_diameter_m = .001  # Orifice diameter [m].
 orifice_length_m = .001  # Orifice length [m].
 
 # Temperatures [K]
-emitter_wall_temperature_K = 1800.  # None: estimate from thermionic emission.
+emitter_wall_temperature_K = 1800  # None: estimate from thermionic emission.
 orifice_wall_temperature_K = None  # None: use emitter wall temperature.
 emitter_neutral_temperature_K = None  # None: use emitter wall temperature.
 orifice_neutral_temperature_K = None  # None: use orifice wall temperature.

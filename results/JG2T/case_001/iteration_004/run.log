@@ -1,0 +1,11 @@
+emitter_wall_temperature_K: 1707.20 K (prescribed)
+orifice_wall_temperature_K: 1707.20 K (equal_to_emitter_wall_assumption)
+emitter_neutral_temperature_K: 1707.20 K (equal_to_emitter_wall_assumption)
+orifice_neutral_temperature_K: 1707.20 K (equal_to_orifice_wall_assumption)
+Automatic temperatures are initial estimates/assumptions, not thermal-equilibrium predictions.
+JG2T/B4+D2+A2+C1/S2 CONVERGED
+WARNING: Bi kinetics and molecular momentum closure incomplete; not independently validated.
+WARNING: density ordering diagnostic failed (ne_orifice <= ne_insert); do not use as a validated thermal load.
+Te insert (eV): 0.861939678339928 ne insert (m^-3): 4.699035532789896e+20
+Internal power metric (W): 73.7133111727281
+Gross surface kinetic load (W): 33.45826342542098

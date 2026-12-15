@@ -1,0 +1,9 @@
+{
+  "model": "JG2T",
+  "iteration": 4,
+  "unit": "W",
+  "heat_mode": "gross_kinetic_not_validated_net_heat",
+  "emitter_bombardment_P": 28.38504525477762,
+  "orifice_plate_bombardment_P": 3.392859960649499,
+  "orifice_lateral_bombardment_P": 1.6803582099938659
+}
